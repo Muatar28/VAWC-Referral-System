@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VAWC Complaint Form</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .form-section {
+      border-left: 4px solid #002147;
+      padding-left: 1rem;
+      margin-bottom: 2rem;
+    }
+    h4.section-title {
+      color: #002147;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .form-label {
+      font-weight: 500;
+    }
+    .form-card {
+      background: #fff;
+      border: 1px solid #dee2e6;
+      border-radius: .5rem;
+      padding: 2rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+<body>
+         <button type="button" class="btn btn-secondary" onclick="history.back()">
+           &larr; Back
+              </button>
+
+
+  <div class="container mt-5">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">REGISTRATION FORM</h2>
+      <h5 class="text-secondary">Violence Against Women Center VAWC, Dera Ghazi Khan</h5>
+    </div>
+
+    <form action="submit.php" method="post" class="form-card">
+
+      <!-- Complaint Info -->
+      <div class="form-section">
+        <h4 class="section-title">Complaint Information</h4>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <label class="form-label">Complain No</label>
+            <input type="number" class="form-control" name="complain_no">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Complain Received By</label>
+            <input type="text" class="form-control" name="complain_received_by">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Complain Type</label>
+            <input type="text" class="form-control" name="complain_type">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Complain Date</label>
+            <input type="date" class="form-control" name="complain_date">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Complain Time</label>
+            <input type="time" class="form-control" name="complain_time">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Complain Location</label>
+            <input type="text" class="form-control" name="complain_location">
+          </div>
+        </div>
+      </div>
+
+      <!-- Victim Details -->
+      <div class="form-section">
+        <h4 class="section-title">Victim Details</h4>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" name="victim_name">
+          </div>
+          <div class="col-md-2">
+            <label class="form-label">Age</label>
+            <input type="number" class="form-control" name="victim_age">
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">CNIC</label>
+            <input type="text" class="form-control" name="victim_cnic">
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">Contact</label>
+            <input type="text" class="form-control" name="victim_contact">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Address</label>
+            <input type="text" class="form-control" name="victim_address">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Relation with Accused</label>
+            <input type="text" class="form-control" name="victim_relation">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Family Caste</label>
+            <input type="text" class="form-control" name="family_caste">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Marital Status</label>
+            <input type="text" class="form-control" name="marital_status">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Qualification</label>
+            <input type="text" class="form-control" name="qualification">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Husband Name</label>
+            <input type="text" class="form-control" name="husband_name">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Phone Number</label>
+            <input type="text" class="form-control" name="phone_no">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Material Provided?</label>
+            <select class="form-select" name="material_provided">
+              <option>Yes</option>
+              <option>No</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Source of Income</label>
+            <select class="form-select" name="source_of_income">
+              <option>Dependent</option>
+              <option>Independent</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">Pregnant?</label>
+            <select class="form-select" name="pregnant">
+              <option>Yes</option>
+              <option>No</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">Life Threat?</label>
+            <select class="form-select" name="life_threat">
+              <option>Yes</option>
+              <option>No</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Signature</label>
+            <input type="text" class="form-control" name="victim_signature">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Thumb Impression</label>
+            <input type="text" class="form-control" name="thumb_impression">
+          </div>
+        </div>
+      </div>
+
+      <!-- Brought By -->
+      <div class="form-section">
+        <h4 class="section-title">Brought By</h4>
+        <div class="row g-3">
+          <div class="col-md-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" name="brought_by_name">
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">CNIC</label>
+            <input type="text" class="form-control" name="brought_by_cnic">
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">Relation</label>
+            <input type="text" class="form-control" name="brought_by_relation">
+          </div>
+          <div class="col-md-3">
+            <label class="form-label">Contact</label>
+            <input type="text" class="form-control" name="brought_by_contact">
+          </div>
+        </div>
+      </div>
+
+      <!-- Accused Details -->
+      <div class="form-section">
+        <h4 class="section-title">Accused Details</h4>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" name="accused_name">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">CNIC</label>
+            <input type="text" class="form-control" name="accused_cnic">
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Address</label>
+            <input type="text" class="form-control" name="accused_address">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Relation with Victim</label>
+            <input type="text" class="form-control" name="accused_relation">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Has the accused been identified?</label>
+            <select class="form-select" name="accused_identified">
+              <option>Yes</option>
+              <option>No</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <label class="form-label">Details if not identified</label>
+            <textarea class="form-control" name="accused_not_identified_details" rows="3"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Referrals -->
+	  
+      <div class="form-section">
+        <h4 class="section-title">Referral Suggestions</h4>
+        <div class="row">
+          <div class="col-md-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" name="referred_medical" value="yes">
+              <label class="form-check-label">Medical</label>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" name="referred_police" value="yes">
+              <label class="form-check-label">Police</label>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" name="referred_prosecutor" value="yes">
+              <label class="form-check-label">Prosecutor</label>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" name="referred_mediation" value="yes">
+              <label class="form-check-label">Mediation</label>
+            </div>
+          </div>
+         
+        <h4>Remarks / Referral Updates</h4>
+       <div class="form-group">
+           <textarea id="remarks" name="remarks" rows="4" placeholder="Add any remarks, notes, or initial observations here..." class="form-control"></textarea>
+        </div>
+		
+
+
+      <!-- Submit Button -->
+      <div class="text-center">
+        <button type="submit" class="btn btn-primary px-5">Submit Complaint</button>
+      </div>
+
+    </form>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
